@@ -41,6 +41,8 @@ except ImportError as exc:
 
 try:
     import shap
+import utils.transport
+import utils.session
 except ImportError as exc:
     raise ImportError("shap is required. Install with: pip install shap") from exc
 
